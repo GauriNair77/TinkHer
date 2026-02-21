@@ -1,0 +1,14 @@
+{
+  "name": "auramap",
+  "version": "1.0.0",
+  "description": "AuraMap — real-time campus emotional heatmap",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix frontend install && npm run --prefix frontend build",
+    "start": "npm --prefix backend start",
+    "dev:backend": "npm run --prefix backend dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "prod": "npm run build && npm start",
+    "seed": "npm run --prefix backend seed"
+  }
+}
