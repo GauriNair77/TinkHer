@@ -96,3 +96,7 @@ https://github.com/user-attachments/assets/d6412ef2-a7d0-4cf7-a650-3112eb627122
 ## Architecture Diagram
 
 The project is deployed on Vercel, using serverless functions for the backend API and static hosting for the React frontend.
+
+
+## Website accessible at:
+https://tink-her.vercel.app/
