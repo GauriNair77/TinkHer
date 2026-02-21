@@ -1,6 +1,6 @@
 # TinkHer
-Team Name : Clover
-Team Members : Thanha P. A.
+* Team Name : Clover
+* Team Members : Thanha P. A.
                Gauri Santosh Nair
 # AuraMap 🗺️✨
 
