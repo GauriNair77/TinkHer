@@ -1,4 +1,7 @@
 # TinkHer
+Team Name : Clover
+Team Members : Thanha P. A.
+               Gauri Santosh Nair
 # AuraMap 🗺️✨
 
 AuraMap is a real-time emotional heatmap for the Sahrdaya College of Engineering and Technology campus. It allows students to anonymously share their mood and see a live visualization of the campus "vibe," zone by zone.
@@ -90,7 +93,7 @@ AuraMap is a real-time emotional heatmap for the Sahrdaya College of Engineering
 
 ## Demo Video
 
-https://github.com/user-attachments/assets/d6412ef2-a7d0-4cf7-a650-3112eb627122
+https://drive.google.com/file/d/1r9YiOHcVfS8or16fT0y9OykYWMFTPnHi/view?usp=drive_link
 
 
 ## Architecture Diagram
