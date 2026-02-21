@@ -8,7 +8,12 @@ const express = require("express");
 const router = express.Router();
 const Groq = require("groq-sdk");
 
-const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
+let groq;
+try {
+  groq = new Groq({ apiKey: process.env.GROQ_API_KEY || "" });
+} catch (err) {
+  console.error("Groq SDK init error:", err.message);
+}
 
 const COLLEGE = "Sahrdaya College of Engineering and Technology, Kodakara, Thrissur, Kerala";
 
